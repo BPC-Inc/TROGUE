@@ -16,6 +16,6 @@ TROGUE is a turn-based dungeon-crawling role-playing game written in BASIC for t
 
 ## Installation
 
-This game requires a 48K model I - it runs on real hardware and in the [trs80gp](http://48k.ca/trs80gp.html) emulator.  To install, simply download the TROGUE.DSK file, insert it into a drive slot under trs80gp, then start BASIC in the emulator.  You can hit <Enter> on files and memory, then run the command:
+This game requires a 48K model I - only tested in the [trs80gp](http://48k.ca/trs80gp.html) emulator so far.  To install, simply download the TROGUE.DSK file, insert it into a drive slot under trs80gp, then start BASIC in the emulator.  You can hit Enter on files and memory, then run the command:
 
 `RUN "TROGLOAD/BAS"` . 
