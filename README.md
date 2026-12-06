@@ -47,5 +47,5 @@ I decided to avoid using the TRS-80 graphic characters in room and hall design, 
 vs TROGUE:
 ![Trogue](assets/trogue-level.png)
 
-Personally I think using regular ascii characters looks cleaner.
+Personally I think using regular ascii characters looks cleaner than trying to build the walls and tunnels using the TRS-80 block characters.
 
