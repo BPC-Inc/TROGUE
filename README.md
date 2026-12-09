@@ -16,7 +16,7 @@ TROGUE is a turn-based dungeon-crawling role-playing game written in BASIC for t
 
 ## Installation
 
-This game requires a 48K model I or a model III - only tested in the [trs80gp](http://48k.ca/trs80gp.html) emulator so far.  To install, simply download the TROGUE.DSK file for the model I or the TROGIII.DMK file for the model III, insert it into a drive slot under trs80gp, then start BASIC in the emulator.  You can hit Enter on files and memory, then run the command:
+This game requires a 48K model I or a model III - only tested in the [trs80gp](http://48k.ca/trs80gp.html) emulator so far.  To install, simply download the [TROGUE.DSK](./TROGUE.DSK) file for the model I or the [TROGIII.dmk](./TROGIII.dmk) file for the model III, insert it into a drive slot under trs80gp, then start BASIC in the emulator.  You can hit Enter on files and memory, then run the command:
 
 `RUN "TROGLOAD/BAS"` 
 
@@ -30,7 +30,7 @@ The program is written in BASIC, and split into 2 parts.  TROGLOAD.BAS is run fi
 
 Loading the 2nd program from disk is the longest part of the process - it takes about 1 min 20 sec for that, and then another 45 seconds or so to finish populating the monsters and items before play can begin.
 
-If you want to start faster, you can paste TROGLOAD.BAS into the emulator from the Edit menu and run it.   It will fail when it tries to launch TROGUE.BAS from the disk, but you can type NEW and then fast-paste it from the Edit menu and run it.  That cuts the load time to about 15 seconds and gets the game interactive in about 50.
+If you want to start faster, you can paste [TROGLOAD.BAS](source/TROGLOAD.BAS) into the emulator from the Edit menu and run it.   It will fail when it tries to launch TROGUE.BAS from the disk, but you can type NEW and then fast-paste it from the Edit menu and run it.  That cuts the load time to about 15 seconds and gets the game interactive in about 50.
 
 ## Source
 In addition to TROGLOAD.BAS and TROGUE.BAS, there is TROGSRC.BAS, which is just TROGUE.BAS with some additional comments left in for clarity.  Since memory is tight they are stripped out of the running code.
