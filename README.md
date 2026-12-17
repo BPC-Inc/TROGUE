@@ -32,6 +32,9 @@ Loading the 2nd program from disk is the longest part of the process - it takes 
 
 If you want to start faster, you can paste [TROGLOAD.BAS](source/TROGLOAD.BAS) into the emulator from the Edit menu and run it.   It will fail when it tries to launch TROGUE.BAS from the disk, but you can type NEW and then fast-paste it from the Edit menu and run it.  That cuts the load time to about 15 seconds and gets the game interactive in about 50.
 
+## Single-file version for web emulators
+[TROGWEB.BAS](source/TROGWEB.BAS) is TROGUE.BAS and TROGLOAD.BAS combined into one program, for Level II emulators with no disk drive (such as TRS80 Player), where TROGLOAD's `RUN "TROGUE/BAS"` gives a UL error. Load or paste it, answer ENTER at MEMORY SIZE?, and type RUN. It sets up the room layouts and machine-language code, then deletes its own loader lines and starts the game.
+
 ## Source
 In addition to TROGLOAD.BAS and TROGUE.BAS, there is TROGSRC.BAS, which is just TROGUE.BAS with some additional comments left in for clarity.  Since memory is tight they are stripped out of the running code.
 
